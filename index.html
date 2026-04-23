@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Time Progress</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="bg-shape bg-shape-1"></div>
+    <div class="bg-shape bg-shape-2"></div>
+    
+    <div class="container">
+        <header>
+            <h1>Time <span class="highlight">Progress</span></h1>
+            <p>Track the journey of your time in real-time.</p>
+        </header>
+
+        <div class="cards-wrapper">
+            <!-- Year Card -->
+            <div class="card glass">
+                <div class="card-header">
+                    <h2>Year</h2>
+                    <div class="time-label" id="year-current-time">Jan 1</div>
+                </div>
+                <div class="progress-container">
+                    <div class="progress-bar-bg">
+                        <div class="progress-bar fill-year" id="bar-year">
+                            <div class="glow"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="stats">
+                    <div class="stat">
+                        <span class="label">Completed</span>
+                        <span class="value" id="val-year-completed">0.000%</span>
+                    </div>
+                    <div class="stat text-right">
+                        <span class="label">Left</span>
+                        <span class="value" id="val-year-left">100.000%</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Week Card -->
+            <div class="card glass">
+                <div class="card-header">
+                    <h2>Week</h2>
+                    <div class="time-label" id="week-current-time">Monday</div>
+                </div>
+                <div class="progress-container">
+                    <div class="progress-bar-bg">
+                        <div class="progress-bar fill-week" id="bar-week">
+                            <div class="glow"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="stats">
+                    <div class="stat">
+                        <span class="label">Completed</span>
+                        <span class="value" id="val-week-completed">0.000%</span>
+                    </div>
+                    <div class="stat text-right">
+                        <span class="label">Left</span>
+                        <span class="value" id="val-week-left">100.000%</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Day Card -->
+            <div class="card glass">
+                <div class="card-header">
+                    <h2>Day</h2>
+                    <div class="time-label" id="day-current-time">00:00:00</div>
+                </div>
+                <div class="progress-container">
+                    <div class="progress-bar-bg">
+                        <div class="progress-bar fill-day" id="bar-day">
+                            <div class="glow"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="stats">
+                    <div class="stat">
+                        <span class="label">Completed</span>
+                        <span class="value" id="val-day-completed">0.000%</span>
+                    </div>
+                    <div class="stat text-right">
+                        <span class="label">Left</span>
+                        <span class="value" id="val-day-left">100.000%</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
